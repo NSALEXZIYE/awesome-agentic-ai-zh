@@ -1,1 +1,3 @@
-"this is a local change" 
+this is a local change.
+this line is edited on github.
+this si a merged version: both local and remote changes are combined.
